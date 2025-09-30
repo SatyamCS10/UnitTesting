@@ -1,0 +1,13 @@
+npm i jest
+npm install --save-dev jest @babel/plugin-transform-modules-commonjs
+npm i babel-jest @babel/preset-env @babel/core --save-dev
+npm install --save-dev @babel/core @babel/preset-env babel-jest
+
+
+
+# Setting up Jest for ES Module in Node.js
+
+# Reference Link: https://how-to.dev/how-to-set-up-jest-for-es-module
+# Reference Link: https://jestjs.io/docs/getting-started
+# Reference Link: https://jestjs.io/docs/ecmascript-modules 
+# Reference Link: https://stackoverflow.com/questions/71860863/jest-with-esm-and-babel
